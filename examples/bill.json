@@ -1,0 +1,16 @@
+{
+  "accountNumber": "ACC-1001",
+  "customerFirstName": "Maria",
+  "periodStart": "2026-11-01",
+  "periodEnd": "2026-12-01",
+  "usageKwh": 625,
+  "previousUsageKwh": 500,
+  "sameMonthLastYearKwh": 700,
+  "charges": [
+    {"label": "Customer charge", "amount": 25.00},
+    {"label": "Energy charge", "amount": 71.25},
+    {"label": "Sales tax", "amount": 5.78}
+  ],
+  "total": 102.03,
+  "dueDate": "2026-12-21"
+}
